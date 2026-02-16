@@ -32,7 +32,10 @@ export async function GET() {
         reference: t.sl_reference,
         cabin: t.cabin,
         cabinLength: t.cabin?.length,
-        cabinBytes: t.cabin ? Array.from(t.cabin).map(c => c.charCodeAt(0)) : []
+        // cabinBytes: t.cabin ? Array.from(t.cabin).map(c => c.charCodeAt(0)) : []
+	cabinBytes: typeof t.cabin === "string"
+  	 ? Array.from(t.cabin).map((c) => c.charCodeAt(0))
+ 	 : []
       }))
     });
   } catch (error) {
