@@ -1,0 +1,105 @@
+{
+  "common": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "trucks": "Trucks",
+    "search": "Search",
+    "viewMore": "View More",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "readMore": "Read More",
+    "loading": "Loading..."
+  },
+  "nav": {
+    "home": "Home",
+    "vehicles": "Vehicles",
+    "sites": "Our Sites",
+    "services": "Services",
+    "contact": "Contact Us",
+    "findTruck": "Find Your Truck",
+    "about": "About Us",
+    "blog": "Blog"
+  },
+  "hero": {
+    "title": "Your Trusted Partner for Used Trucks",
+    "subtitle": "Discover our selection of quality trucks, inspected and guaranteed",
+    "cta": "View Trucks"
+  },
+  "trucks": {
+    "title": "Our Trucks",
+    "subtitle": "Discover our selection of quality used trucks",
+    "viewDetails": "View Details",
+    "specifications": "Specifications",
+    "price": "Price",
+    "mileage": "Mileage",
+    "year": "Year",
+    "brand": "Brand",
+    "model": "Model",
+    "cabinVersion": "Cabin Version",
+    "power": "Power (HP)",
+    "status": "Status",
+    "available": "Available",
+    "sold": "Sold",
+    "reserved": "Reserved",
+    "loading": "Loading trucks...",
+    "noResults": "No trucks found matching your filters.",
+    "trucksTab": "Trucks",
+    "aboutTab": "Learn more about Second Lease"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to answer all your questions",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send",
+    "address": "Address",
+    "callUs": "Call Us",
+    "emailUs": "Email Us"
+  },
+  "footer": {
+    "description": "Your trusted partner for quality used trucks",
+    "navigation": "Navigation",
+    "home": "Home",
+    "vehicles": "Vehicles",
+    "sites": "Our Sites",
+    "ourTrucks": "Our Trucks",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "contactInfo": "Contact",
+    "followUs": "Follow Us",
+    "copyright": "All rights reserved"
+  },
+  "homepage": {
+    "latestProducts": "Latest Products",
+    "trucksForAfrica": "Trucks for Africa",
+    "soldTrucks": "Sold Trucks",
+    "advertisement": "Advertisement",
+    "adSpace": "Space for your advertising content",
+    "newsletter": "Newsletter",
+    "newsletterTitle": "Subscribe to our newsletter for the latest news and promotions",
+    "emailPlaceholder": "Email address",
+    "subscribe": "Subscribe",
+    "sending": "Sending...",
+    "privacyNotice": "We take your privacy seriously. We will only send one email per week and will never share your information with third parties."
+  },
+  "services": {
+    "title": "Quality Second Lease vehicles deserve high-quality services",
+    "advantages": "Our Advantages",
+    "contactUs": "Contact Us",
+    "viewAllModels": "View all models",
+    "needAssistance": "Need immediate assistance?",
+    "assistanceText": "The Second Lease by Bonne Route Auto assistance service, accessible 24/7, guarantees fast and efficient support to ensure the continuity of your operations, wherever you are."
+  },
+  "cookies": {
+    "title": "We use cookies",
+    "description": "We use cookies to improve your experience, analyze traffic, and personalize content. By accepting, you help us improve our services.",
+    "accept": "Accept cookies",
+    "decline": "Decline",
+    "privacyPolicy": "Privacy Policy"
+  }
+}

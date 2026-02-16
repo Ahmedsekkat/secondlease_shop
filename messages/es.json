@@ -1,0 +1,105 @@
+{
+  "common": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "trucks": "Camiones",
+    "search": "Buscar",
+    "viewMore": "Ver Más",
+    "learnMore": "Saber Más",
+    "getStarted": "Comenzar",
+    "readMore": "Leer Más",
+    "loading": "Cargando..."
+  },
+  "nav": {
+    "home": "Inicio",
+    "vehicles": "Vehículos",
+    "sites": "Nuestros Sitios",
+    "services": "Servicios",
+    "contact": "Contáctanos",
+    "findTruck": "Encuentra Tu Camión",
+    "about": "Sobre Nosotros",
+    "blog": "Blog"
+  },
+  "hero": {
+    "title": "Tu Socio de Confianza para Camiones Usados",
+    "subtitle": "Descubre nuestra selección de camiones de calidad, inspeccionados y garantizados",
+    "cta": "Ver Camiones"
+  },
+  "trucks": {
+    "title": "Nuestros Camiones",
+    "subtitle": "Descubre nuestra selección de camiones usados de calidad",
+    "viewDetails": "Ver Detalles",
+    "specifications": "Especificaciones",
+    "price": "Precio",
+    "mileage": "Kilometraje",
+    "year": "Año",
+    "brand": "Marca",
+    "model": "Modelo",
+    "cabinVersion": "Versión de cabina",
+    "power": "Potencia (CV)",
+    "status": "Estado",
+    "available": "Disponible",
+    "sold": "Vendido",
+    "reserved": "Reservado",
+    "loading": "Cargando camiones...",
+    "noResults": "No se encontraron camiones que coincidan con sus filtros.",
+    "trucksTab": "Camiones",
+    "aboutTab": "Más información sobre Second Lease"
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Estamos aquí para responder todas tus preguntas",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "phone": "Teléfono",
+    "message": "Mensaje",
+    "send": "Enviar",
+    "address": "Dirección",
+    "callUs": "Llámanos",
+    "emailUs": "Envíanos un correo"
+  },
+  "footer": {
+    "description": "Tu socio de confianza para camiones usados de calidad",
+    "navigation": "Navegación",
+    "home": "Inicio",
+    "vehicles": "Vehículos",
+    "sites": "Nuestros Sitios",
+    "ourTrucks": "Nuestros Camiones",
+    "services": "Servicios",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "contactInfo": "Contacto",
+    "followUs": "Síguenos",
+    "copyright": "Todos los derechos reservados"
+  },
+  "homepage": {
+    "latestProducts": "Últimos productos",
+    "trucksForAfrica": "Camiones para África",
+    "soldTrucks": "Camiones vendidos",
+    "advertisement": "Publicidad",
+    "adSpace": "Espacio para su contenido publicitario",
+    "newsletter": "Boletín",
+    "newsletterTitle": "Suscríbase a nuestro boletín para recibir las últimas noticias y promociones",
+    "emailPlaceholder": "Dirección de correo electrónico",
+    "subscribe": "Suscribirse",
+    "sending": "Enviando...",
+    "privacyNotice": "Nos tomamos en serio su privacidad. Solo enviaremos un correo electrónico por semana y nunca compartiremos su información con terceros."
+  },
+  "services": {
+    "title": "Los vehículos Second Lease de calidad merecen servicios de alta calidad",
+    "advantages": "Nuestras Ventajas",
+    "contactUs": "Contáctanos",
+    "viewAllModels": "Ver todos los modelos",
+    "needAssistance": "¿Necesita asistencia inmediata?",
+    "assistanceText": "El servicio de asistencia Second Lease by Bonne Route Auto, accesible las 24 horas del día, los 7 días de la semana, garantiza una atención rápida y eficaz para asegurar la continuidad de sus operaciones, dondequiera que esté."
+  },
+  "cookies": {
+    "title": "Usamos cookies",
+    "description": "Utilizamos cookies para mejorar su experiencia, analizar el tráfico y personalizar el contenido. Al aceptar, nos ayuda a mejorar nuestros servicios.",
+    "accept": "Aceptar cookies",
+    "decline": "Rechazar",
+    "privacyPolicy": "Política de privacidad"
+  }
+}

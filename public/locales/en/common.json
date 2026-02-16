@@ -1,0 +1,98 @@
+{
+  "header": {
+    "tagline": "SECOND LEASE, YOUR FIRST CHOICE",
+    "phone": "+22 555 555 555",
+    "connectionPortal": "Portal Login",
+    "home": "Home",
+    "findTruck": "Find Your Truck",
+    "services": "Services",
+    "news": "News",
+    "about": "About",
+    "contact": "Contact",
+    "latestTrucks": "Latest Trucks Added",
+    "noTrucksAvailable": "No trucks available at the moment",
+    "viewCatalog": "Browse our complete catalog",
+    "viewAllTrucks": "View All Trucks"
+  },
+  "trucks": {
+    "reference": "Ref",
+    "year": "Year",
+    "mileage": "Mileage",
+    "configuration": "Configuration",
+    "power": "Power",
+    "viewDetails": "View details",
+    "requestQuote": "Request a quote",
+    "sold": "Sold",
+    "reserved": "Reserved",
+    "inStock": "In Stock",
+    "maintenance": "Maintenance",
+    "available": "Available",
+    "professionalVehicle": "Professional quality vehicle"
+  },
+  "truckDetail": {
+    "breadcrumb": {
+      "home": "Home",
+      "trucks": "Trucks"
+    },
+    "sold": {
+      "title": "This truck has been sold",
+      "message": "Unfortunately, this vehicle is no longer available. But don't worry! We have other similar trucks that might interest you.",
+      "viewSimilar": "View similar trucks"
+    },
+    "referenceNumber": "Reference number",
+    "availableInStock": "AVAILABLE IN STOCK",
+    "downloadTechnicalSheet": "Download technical sheet",
+    "yourPersonalAdvisor": "Your personal advisor",
+    "advisorMessage": "Your Second Lease personal advisor is ready to answer your questions in your language.",
+    "contactUs": "Contact us",
+    "chatWithUs": "Chat with us",
+    "similarVehicles": "Similar vehicles",
+    "similarTrucksAvailable": "Similar Trucks Available",
+    "discoverSimilar": "Discover these available {brand} trucks that might interest you"
+  },
+  "form": {
+    "title": "Fill Out the Form and We Will Contact You",
+    "subtitle": "Our team will contact you as soon as possible with an offer tailored to your needs.",
+    "fullName": "Full name",
+    "companyName": "Company name",
+    "fleetSize": "Fleet size",
+    "city": "City",
+    "phone": "Phone number",
+    "email": "Email address",
+    "financing": "Financing",
+    "credit": "Credit",
+    "cash": "Cash",
+    "message": "Message (optional)",
+    "submit": "Send My Request",
+    "sending": "Sending...",
+    "successTitle": "Request sent successfully!",
+    "successMessage": "Thank you for your request. Our sales team will contact you within 24 hours to discuss your project and offer you a personalized quote.",
+    "consent": "By submitting this form, you agree to be contacted by our sales team."
+  },
+  "footer": {
+    "description": "Your trusted partner for acquiring quality professional vehicles in Morocco.",
+    "navigation": "Navigation",
+    "home": "Home",
+    "ourTrucks": "Our Trucks",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "contactInfo": "Contact Information",
+    "address": "Address",
+    "addressLine": "Tangier, Morocco",
+    "phone": "Phone",
+    "email": "Email",
+    "followUs": "Follow us",
+    "allRightsReserved": "All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred. Please try again.",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
+  }
+}

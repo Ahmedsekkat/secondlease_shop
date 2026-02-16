@@ -1,0 +1,98 @@
+{
+  "header": {
+    "tagline": "SECOND LEASE, VOTRE PREMIER CHOIX",
+    "phone": "+22 555 555 555",
+    "connectionPortal": "Connexion Portail",
+    "home": "Accueil",
+    "findTruck": "Trouvez Votre Camion",
+    "services": "Services",
+    "news": "Actualités",
+    "about": "À Propos",
+    "contact": "Contact",
+    "latestTrucks": "Derniers Camions Ajoutés",
+    "noTrucksAvailable": "Aucun camion disponible pour le moment",
+    "viewCatalog": "Consultez notre catalogue complet",
+    "viewAllTrucks": "Voir Tous les Camions"
+  },
+  "trucks": {
+    "reference": "Réf",
+    "year": "Année",
+    "mileage": "Kilométrage",
+    "configuration": "Configuration",
+    "power": "Puissance",
+    "viewDetails": "Voir détails",
+    "requestQuote": "Demander une offre",
+    "sold": "Vendu",
+    "reserved": "Réservé",
+    "inStock": "En Stock",
+    "maintenance": "Maintenance",
+    "available": "Disponible",
+    "professionalVehicle": "Véhicule professionnel de qualité"
+  },
+  "truckDetail": {
+    "breadcrumb": {
+      "home": "Accueil",
+      "trucks": "Camions"
+    },
+    "sold": {
+      "title": "Ce camion a été vendu",
+      "message": "Malheureusement, ce véhicule n'est plus disponible. Mais ne vous inquiétez pas ! Nous avons d'autres camions similaires qui pourraient vous intéresser.",
+      "viewSimilar": "Voir les camions similaires"
+    },
+    "referenceNumber": "Numéro de référence",
+    "availableInStock": "DISPONIBLE SUR STOCK",
+    "downloadTechnicalSheet": "Télécharger la fiche technique",
+    "yourPersonalAdvisor": "Votre conseiller personnel",
+    "advisorMessage": "Votre conseiller personnel Second Lease est prêt à répondre à vos questions dans votre langue.",
+    "contactUs": "Contactez-nous",
+    "chatWithUs": "Discutez avec nous",
+    "similarVehicles": "Véhicules similaires",
+    "similarTrucksAvailable": "Camions Similaires Disponibles",
+    "discoverSimilar": "Découvrez ces camions {brand} disponibles qui pourraient vous intéresser"
+  },
+  "form": {
+    "title": "Remplissez le Formulaire et Nous Vous Contacterons",
+    "subtitle": "Notre équipe vous contactera dans les plus brefs délais avec une offre adaptée à vos besoins.",
+    "fullName": "Nom et prénom",
+    "companyName": "Nom de la société",
+    "fleetSize": "Nombre du camion parc",
+    "city": "Ville",
+    "phone": "Numéro téléphone",
+    "email": "Adresse email",
+    "financing": "Financement",
+    "credit": "Crédit",
+    "cash": "Comptant",
+    "message": "Message (optionnel)",
+    "submit": "Envoyer ma Demande",
+    "sending": "Envoi en cours...",
+    "successTitle": "Demande envoyée avec succès !",
+    "successMessage": "Merci pour votre demande. Notre équipe commerciale vous contactera dans les 24 heures pour discuter de votre projet et vous proposer une offre personnalisée.",
+    "consent": "En soumettant ce formulaire, vous acceptez d'être contacté par notre équipe commerciale."
+  },
+  "footer": {
+    "description": "Votre partenaire de confiance pour l'acquisition de véhicules professionnels de qualité au Maroc.",
+    "navigation": "Navigation",
+    "home": "Accueil",
+    "ourTrucks": "Nos Camions",
+    "services": "Services",
+    "about": "À Propos",
+    "contact": "Contact",
+    "contactInfo": "Informations de Contact",
+    "address": "Adresse",
+    "addressLine": "Tanger, Maroc",
+    "phone": "Téléphone",
+    "email": "Email",
+    "followUs": "Suivez-nous",
+    "allRightsReserved": "Tous droits réservés."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "close": "Fermer",
+    "previous": "Précédent",
+    "next": "Suivant"
+  }
+}
